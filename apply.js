@@ -66,7 +66,7 @@
     var sentScreen = document.getElementById('sent-screen');
     if (formScreen) formScreen.style.display = 'none';
     if (sentScreen) sentScreen.style.display = '';
-    window.scrollTo(0, 0);
+    if (sentScreen) sentScreen.scrollIntoView({ block: 'center' });
 
     window.location.href = href;
   });
